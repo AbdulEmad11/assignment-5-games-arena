@@ -1,0 +1,809 @@
+root:{
+    --main-color:rgb(201, 254, 28);
+}
+body{    font-family: Days One, sans-serif;
+
+font-weight: bold;}
+body::selection{
+    background-color:rgb(201, 254, 28);
+    color: black;
+}
+
+
+.navbar{
+   
+    padding: 10px 0px;
+    padding-right: 15%;
+    padding-left: 10%;
+    background-color: black !important;
+    color: white !important;
+    border-bottom: 1px rgba(128, 128, 128, 0.411) solid;
+}
+.navbar-brand{
+color:rgb(201, 254, 28);
+}
+.navbar-brand:hover{
+color:rgb(201, 254, 28);
+}
+.nav-item.home .nav-link{
+    color:rgb(201, 254, 28) !important;
+
+}
+.navbar-text{
+    width: 40px;
+}
+.navbar-text a button{
+    background-color:rgb(201, 254, 28);
+    width: 230%;
+    height: 35px;
+    border-radius: 10px;
+    border: 0px;
+    transition: .4s ;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar-text a button:hover{
+     background-color:rgb(201, 254, 28);
+    box-shadow: 0 0 5px white;
+}
+.navbar-text a button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%; 
+    width: 100%;
+    height: 100%;
+    
+    background: linear-gradient(
+        50deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.5), 
+        transparent
+    );
+    transition: 0.3s ; 
+}
+
+
+.navbar-text a button:hover::before {
+    left: 100%; 
+}
+.navbar-text a .nav-link{
+color: white ;
+}
+.navbar-text a:hover{
+color:rgb(201, 254, 28);
+}
+
+.nav-item .nav-link{
+    transition: 0,3s;
+    font-size: 15px;
+}
+.nav-item .nav-link:hover{
+    color:rgb(201, 254, 28);
+
+}
+.head{
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.9), 
+        rgba(0, 0, 0, 0.9)
+    ), url(./images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment:fixed;
+    height: 740px;
+    width: 100%;
+    position: relative;
+}
+.righthead{
+    width: 36%;
+    height: 100%;
+    margin-left: 15%;
+    padding-top: 11%;
+    
+}
+.righthead h1 {
+    font-size: 70px !important;
+    font-weight: inherit; 
+    color: aliceblue !important;
+}
+.righthead h1 span{
+ color:rgb(201, 254, 28);
+}
+.righthead p{
+    color: white !important;
+    font-weight: lighter;
+    margin-top: 40px;
+}
+.rightbutton{
+    margin-top: 30px;
+}
+.rightbutton #b1{
+    background-color:rgb(201, 254, 28);
+    color: black;
+    border: 0px;
+    height: 60px;
+    width: 40%;
+    border-radius: 10px;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.rightbutton #b1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%; 
+    width: 100%;
+    height: 100%;
+   
+    
+    background: linear-gradient(
+        50deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.9), 
+        transparent
+    );
+    transition: 0.3s ; 
+}
+
+
+.rightbutton #b1:hover::before {
+    left: 100%; 
+}
+
+
+
+
+
+
+.rightbutton #b2{
+    background-color:rgba(201, 254, 28, 0);
+    color:rgb(201, 254, 28);
+    border: 2px solid rgb(201, 254, 28);;
+    height: 60px;
+    width: 40%;
+    border-radius: 10px;
+    margin-left: 11px;
+    transition: 0.2s;
+}
+.rightbutton #b2:hover{
+    background-color:rgb(201, 254, 28); 
+    color: black;
+}
+.leftimg{
+    width: 37%;
+    height: 50%;
+    margin-top:15% ;
+    margin-left: 2%;
+    background-image: url(./images/hero-img.png);
+    background-position: center;
+    background-size: cover ;
+    border: 5px solid rgb(201, 254, 28);
+    border-radius: 20px;
+    position: relative;
+    
+
+}
+
+.head{
+    display: flex;
+}
+.leftimg .mm{
+    color:rgb(201, 254, 28);
+    margin-top: 50%;
+    width: 50px;
+    
+}
+.design{
+      position: absolute;
+    content: "";
+    top: 70%;
+   margin-left: 51%;
+    width: 10%;
+    height: 90px;
+    background-color: black;
+    border: 1px solid rgba(128, 128, 128, 0.625);
+    border-radius: 10px;
+    display:flex;
+}
+.design i{
+    color:rgb(201, 254, 28);
+    margin-top: 22%;
+    margin-left: 18%;
+    font-size: 20px;
+}
+.wridesign{
+    width: 70%;
+    height: auto;
+    position: absolute;
+    top: 26%;
+    left: 38%;
+    content: "";
+    font-size: 12px;
+    font-weight: lighter;
+    color: gray;
+}
+.wridesign span{
+    font-size: 17px;
+    color: white;
+    font-weight: bold;
+}
+.section2{
+    width: 100%;
+    height: auto;
+    background-color: black;
+
+    padding-top: 90px;
+    padding-bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: static;
+}
+.container{
+    position: relative;
+}
+.section2 .container h2{
+    color:rgb(201, 254, 28) !important;
+    font-weight: bold !important;
+    align-items: center;
+    text-align: center !important;
+    font-size: 15px;
+    position: relative;
+}
+.sodo{
+    position: relative;
+    text-align: center !important;
+    
+}
+.sodo::before{
+    position: absolute;
+    content: "";
+    top: 50%;
+   transform: translateY(-50%);
+    left:32%;
+    width:10%;
+    height: 4px;
+    
+     background:linear-gradient(to right ,transparent,rgb(201, 254, 28)) !important;
+}
+.sodo::after{
+    position: absolute;
+    content: "";
+    top: 50%;
+   transform: translateY(-50%);
+    right: 32%;
+    width: 10%;
+    height: 4px;
+     background:linear-gradient(to left ,transparent,rgb(201, 254, 28)) !important;
+}
+.sodo-h1{
+    font-size: 55px;
+    color: white !important;
+font-weight: bold;
+}
+
+.carousel-item .mad .a1{
+    
+border-radius: 20px !important;
+width:100%;
+height: 290px;
+object-fit: cover;
+
+
+}
+
+.bu1{
+   background-color: rgba(0, 0, 0, 0);
+   font-size: 24px;
+   padding: 11px;
+   border: 2px solid rgba(255, 254, 254, 0.249);
+   border-radius:100px;
+   color: rgba(253, 251, 251, 0.511);}
+
+   .bu1:hover{
+     color: rgb(201, 254, 28) !important;
+     border: 2px solid  rgb(201, 254, 28) !important;
+     background-color: transparent;
+   }
+.b3{
+    background-color: transparent;
+    border: 2px solid rgb(201, 254, 28) !important;
+    width: 16%;
+    border-radius: 8px;
+    color: rgb(201, 254, 28) !important;
+   
+
+}
+.b3:hover{
+    color: black !important;
+    background-color:rgb(201, 254, 28) !important ;
+}
+.game-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.game-card img{
+    transition: 0.5s;
+}
+.game-card:hover img{
+    transform: scale(1.2);
+    
+}
+.card-overlay{
+    width: 100%;
+   height: 100%;
+   
+    position: absolute;
+    top: 0%;
+    border-radius:8px;
+    background:transparent;
+   opacity: 0.001;
+    
+    transition:0.3s;
+}
+.card-overlay:hover{
+    width: 100%;
+    height: 100%;
+   background:linear-gradient(to top,rgba(201, 254, 28, 0.575) 10%,transparent 50%);
+   border: 2px solid rgb(201, 254, 28) !important;
+   border-radius: 20px;
+  opacity: 1;
+    visibility: visible;
+ 
+}
+.card-overlay .tags .badge{
+    background-color: rgba(0, 0, 0, 0.352);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.carousel-item {
+    transition: transform 0.2s ease-in-out, opacity 0.8s ease-in-out;
+}
+.sec3{
+    background-color: black;
+    padding-bottom: 50px;
+}
+.head2{
+    width: 100%;
+    text-align: center;
+margin-top: 100px;
+color: white !important;
+}
+.p{
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    color:rgb(201, 254, 28) !important;
+    font-weight: bold;
+}
+.p::before{
+    content: "";
+   
+    flex: 1;
+ background:linear-gradient(to right ,transparent,rgb(201, 254, 28)) !important;
+ height: 4px;
+max-width: 15%;
+
+}
+.p::after{
+     content: "";
+   
+    flex: 1;
+ background:linear-gradient(to left ,transparent,rgb(201, 254, 28)) !important;
+ height: 4px;
+max-width: 15%;
+}
+.sec3 h1{
+    font-weight: bold;
+    font-size: 55px;
+}
+.sec3 h2.h22{
+    font-weight: bold;
+    font-size: 50px;
+    color: white !important;
+}
+.cardss{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+  
+
+}
+.body2{
+    margin-top: 7%;
+}
+.cardss .card{
+width: 100%;
+height: 300px;
+border-radius: 20px;
+border: 1px solid rgba(43, 46, 129, 0.448);
+background-color: rgba(108, 106, 106, 0.184);
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+.cardss .card .mar{
+    color: white !important;
+    font-weight: bold;
+    font-size: 25px;
+}
+.cardHover{
+    transition: .5s;
+    position: relative;
+}
+.cardHover .back{
+    transition: .5s;
+}
+.cardHover::before{
+ content: "\f04b"; 
+    font-family: "Font Awesome 5 Free";
+    font-size: 40px;
+     transform: scaleY(1.4);
+    transform: rotate(-135deg);
+    top: -15%;
+    left: -20%;
+    position: absolute;
+    color: rgb(201, 254, 28);
+   opacity: 0.001;
+   transition: .6s;
+    
+}
+.cardHover::after{
+ content: "\f04b"; 
+    font-family: "Font Awesome 5 Free";
+    font-size: 40px;
+     transform: scaleY(1.4);
+    transform: rotate(47deg);
+    bottom: -15%;
+    right: -20%;
+    position: absolute;
+    color: rgb(201, 254, 28);
+    opacity: 0.001;
+    transition: .6s;
+   
+    
+}
+.cardHover:hover{
+    border: 1px solid rgb(201, 254, 28);
+}
+.cardHover:hover .back{
+    background-color:rgb(201, 254, 28) !important;
+    color: black !important;
+}
+.cardHover:hover::before {
+    opacity: 1;
+    top: 4%;
+    left: 7%;
+}
+
+.cardHover:hover::after {
+    opacity: 1;
+      bottom: 4%;
+    right: 7%;
+}
+.gradiant{
+    width: 40%;
+    height: 4px;
+    margin: 50px auto;
+    background:linear-gradient(to right, 
+        transparent 0%,                
+        rgb(0, 0, 0) 5%,   
+        rgb(201, 254, 28) 40%,         
+        rgb(6, 6, 6) 100%,   
+        transparent 100%);
+       box-shadow:  0 0 15px rgba(201, 254, 28, 0.7);
+}
+
+.marquee-section {
+    width: 100%;
+    overflow: hidden;
+    background-color: black;
+    padding: 30px 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+.marquee-track {
+    display: flex;
+    gap: 30px;
+    width: max-content;
+    animation: scrollMarquee 25s linear infinite;
+}
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+.marquee-item {
+    width: 110px;
+    height: 110px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: rgba(108, 106, 106, 0.184);
+    border: 1px solid rgba(43, 46, 129, 0.448);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+.marquee-item:hover {
+    border-color: rgb(201, 254, 28);
+    transform: scale(1.05);
+}
+.marquee-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+@keyframes scrollMarquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.team-section {
+    background-color: black;
+    padding: 90px 0;
+}
+.team-card {
+    background-color: rgba(108, 106, 106, 0.184);
+    border: 1px solid rgba(43, 46, 129, 0.448);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: 0.4s;
+}
+.team-card:hover {
+    border-color: rgb(201, 254, 28);
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.team-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.team-card:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+.badge-side {
+    position: absolute;
+    right: 15px;
+    top: 180px;
+    writing-mode: vertical-rl;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgb(201, 254, 28);
+    padding: 8px 4px;
+    font-size: 11px;
+    border-radius: 6px;
+    border: 1px solid rgb(201, 254, 28);
+    letter-spacing: 1px;
+}
+.team-card-info {
+    padding: 20px;
+}
+
+.contact-section {
+    background-color: black;
+    padding: 90px 0;
+}
+.contact-info-card {
+    background-color: rgba(108, 106, 106, 0.184);
+    border: 1px solid rgba(43, 46, 129, 0.448);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+.contact-info-card:hover {
+    border-color: rgb(201, 254, 28);
+}
+.info-icon {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(201, 254, 28);
+    color: black;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+.community-box {
+    background-color: rgb(201, 254, 28);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+}
+.social-icon-btn {
+    width: 40px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-icon-btn:hover {
+    background-color: white;
+    color: black;
+}
+.contact-form-card {
+    background-color: rgba(108, 106, 106, 0.184);
+    border: 1px solid rgba(43, 46, 129, 0.448);
+    border-radius: 20px;
+    padding: 35px;
+}
+.form-control {
+    background-color: rgba(26, 32, 44, 0.8) !important;
+    border: 1px solid rgba(128, 128, 128, 0.4) !important;
+    color: white !important;
+    border-radius: 10px !important;
+    padding: 12px 15px !important;
+}
+.form-control:focus {
+    border-color: rgb(201, 254, 28) !important;
+    box-shadow: 0 0 10px rgba(201, 254, 28, 0.2) !important;
+}
+.btn-send {
+    background-color: rgb(201, 254, 28);
+    color: black;
+    border: 0;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.btn-send:hover {
+    box-shadow: 0 0 15px rgba(201, 254, 28, 0.6);
+}
+
+.site-footer {
+    background-color: #05070a;
+    padding: 70px 0 30px 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+    color: white;
+}
+.footer-social {
+    color: gray;
+    font-size: 18px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.footer-social:hover {
+    color: rgb(201, 254, 28);
+}
+.footer-links li {
+    margin-bottom: 12px;
+}
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: normal;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    color: rgb(201, 254, 28);
+    padding-left: 5px;
+}
+.footer-legal a {
+    color: gray;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: normal;
+    transition: 0.3s;
+}
+.footer-legal a:hover {
+    color: rgb(201, 254, 28);
+}
+
+@media (max-width: 1199px) {
+    .righthead {
+        width: 45%;
+        margin-left: 8%;
+        padding-top: 8%;
+    }
+    .leftimg {
+        width: 38%;
+        margin-left: 2%;
+    }
+    .design {
+        margin-left: 48%;
+        width: 14%;
+    }
+}
+
+@media (max-width: 991px) {
+    .navbar {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+    .head {
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+        padding-top: 100px;
+        padding-bottom: 50px;
+    }
+    .righthead {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        padding-top: 20px;
+        text-align: center;
+    }
+    .righthead h1 {
+        font-size: 40px !important;
+    }
+    .leftimg {
+        width: 80%;
+        height: 300px;
+        margin: 30px auto 0 auto;
+    }
+    .design {
+        position: relative;
+        top: auto;
+        margin: 20px auto 0 auto;
+        width: 200px;
+    }
+    .cardss {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    .sodo::before, .sodo::after {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .cardss {
+        grid-template-columns: 1fr !important;
+    }
+    .b3 {
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .righthead h1 {
+        font-size: 30px !important;
+    }
+    .rightbutton {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .rightbutton #b1, .rightbutton #b2 {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+    .b3 {
+        width: 100% !important;
+    }
+    .sodo-h1 {
+        font-size: 32px !important;
+    }
+    .sec3 h1 {
+        font-size: 35px !important;
+    }
+    .sec3 h2.h22 {
+        font-size: 30px !important;
+    }
+}
